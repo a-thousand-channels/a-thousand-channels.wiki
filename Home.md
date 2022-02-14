@@ -1,6 +1,10 @@
 Welcome to the a-thousand-channels wiki!
 
+**For informations about our mapping platform visit [our documentation](https://github.com/a-thousand-channels/ORTE-backend/wiki)**
 
+----
+
+Here we collect infos and hints to edit and style our Website:
 
 
 
