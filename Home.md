@@ -6,7 +6,7 @@ Welcome to the a-thousand-channels wiki!
 
 Here we collect infos and hints to edit and style our Website:
 
-
+The [basic Markdown syntaxt](https://www.markdownguide.org/basic-syntax/)
 
 
 ## Logo + colors
