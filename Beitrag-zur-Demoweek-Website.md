@@ -10,6 +10,24 @@ summary: A 1000 channels ist ein Softwareprojekt. Seit September 2021 entwicklen
 
 # A Thousand Channels – eine queere 🏳️‍🌈 Mapping 🌎 Plattform 🎁
 
-## 
+## Idee
 
-### 
+s. Antrag
+
+## Ein Angebot um queere Geschichten zu kartieren
+
+s. Website
+
+## Making of
+
+(Scribbles)
+
+## Ein Baukasten
+
+### Datenschutz
+
+### Map to go
+
+## Wie weiter?
+
+## Danke!
