@@ -17,15 +17,7 @@ summary: A 1000 channels ist ein Softwareprojekt. Seit September 2021 entwicklen
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--client-mockup-navigation.jpg?raw=true" width="300">
 
 
-
-s. Antrag
-
 ## Ein Angebot um queere Geschichten zu kartieren
-
-s. Website
-
-## Making of
-
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_f259a4192fe90769ee0b66b918bbc63f.jpg?raw=true" width="250">
 
@@ -37,16 +29,21 @@ s. Website
 
 ## Ein Baukasten
 
+### Backend
+
+### Webclient
+
 ### Datenschutz
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--backend-rasterizing2.gif?raw=true" width="300">
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--backend-privacy-features.jpg?raw=true" width="300">
 
-
-
-
 ### Map to go
+
+## Background
+
+
 
 ## Wie weiter?
 
