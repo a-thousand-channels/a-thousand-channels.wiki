@@ -26,7 +26,7 @@ Mit unserer Plattform wollen wir einen Werkzeugkasten anbieten, der auch ohne be
 
 Wir sind superhappy, dass wir im Entwicklungsprozess verschiedene Mappings integrieren konnten. Dabei wurden unsere "Baustelle" für das Kartieren eingesetzt, entwickelte Features erprobt und neue Bedürfnisse formuliert, während wir mit dem Feedback aus diesen Anwendungen unser Projekt verbessern und weiterentwicklen konnten. 
 
-Unseren [Design- und Entwicklungsprozess](https://www.are.na/a-thousand-channels) haben wir in einem Arena-Channel dokumentiert
+Unseren [Design- und Entwicklungsprozess](https://www.are.na/a-thousand-channels haben wir in einem Arena-Channel) dokumentiert.
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-client-scribble.jpg?raw=true" width="250">
 
