@@ -12,7 +12,7 @@ summary: A 1000 channels ist ein Softwareprojekt. Seit September 2021 entwicklen
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_073ef510c5533d10faece4f869b8dffd.jpg?raw=true" width="300">
 
-## Ein digitales Angebot um queere Geschichten zu kartieren 🌎📚🗺
+## Ein digitales Angebot um queere Geschichten zu kartieren 🧶
 
 Seit September 2021 entwickeln wir eine Mappingplattform, mit der queere Narrationen leicht zugänglich auf einer Karte visualisiert und veröffentlicht werden können.
 
@@ -36,12 +36,12 @@ Unseren Design- und Entwicklungsprozess haben wir in einem Arena-Channel dokumen
 
 (Scribbles)
 
-## Ein Baukasten 🪜🔧
+## Ein Baukasten 🔧
 
 Das Bild vom Baukasten ist sicherlich schon häufig bemüht worden, trotzdem scheint es uns auch hier zu passen. Wir stellen verschiedene Tools - eben Funktionen, Werkzeuge, Bausteine - zur Verfügung, die genutzt werden können. Nicht alle Optionen müssen genutzt werden: Wichtig ist uns mehr, was erzählt werden soll und was dafür gebraucht wird – oder um im Konjunktiv zu sprechen: gebraucht werden könnte.
 In diesem Sinn verstehen wir den Baukasten als ein Angebot, aus dem genommen und geschöpft werden kann.
 
-### Backend
+### Backend 💻
 
 Wir haben für das Projekt das ORTE Backend eingesetzt und an die Bedürfnisse, die in unserem Konzept und dann bei den Betatests und Probeanwendungen formuliert wurden, angepaßt. Dabei haben wir die Software um Export- und Datenschutzfunktionen erweitert und die Möglichkeit geschaffen, Beziehungen zwischen Orten und Ereignissen zu visualisieren und Orte mit Medien und Anmerkungen zu verknüpfen.<br>
 
@@ -53,7 +53,7 @@ Die technische Entwicklung haben wir durch Tools wie Rspec, Capybara, Cypress, R
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/orte%20small%20samall%20small.gif)
 
-### Webclient 💻
+### Webclient 📱
 
 Die fertige Karte kann über ein einfaches Frontend betrachtet und veröffentlicht werden. Wir haben dazu einen Webclient konzipiert und designt, der die Karte schnell, einfach und intuitiv benutzbar macht. Dabei hilft ein innovatives UI-Design. Über verschiedene Optionen – etwa Hintergrundbild und -farbe, Auswahl einer Hintergrundkarte – können die Produzent*innen der Karte das Aussehen des Clients bestimmen. <br>
 Das Ergebnis ist mobile-first, die Views lassen sich durch Swipes, Tastatur oder Mausklicks ansteuern.
@@ -73,7 +73,7 @@ Wir haben mehrere kleine Datenschutz-Funktionen in das Backend implementiert, u.
 Für die User*innen wollen wir eine strukturelle Abhängigkeit vermeiden, die bei der Benutzung einer Plattform im Internet (oder eines "Software-as-a-service") entsteht. Daher setzen wir am Ende eines Mappingprozess mit unserer Plattform das Angebot, die Karte "mitzunehmen". <br>
 Dieses Feature haben wir Map-to-go genannt: Die eigene Karte kann schwellenniedrig als statische Website exportiert und auf dem eigenen Webspace veröffentlicht werden. (Und für technisch Versierte steht eine einfache JSON-Schnittstelle zu Verfügung, um einen eigenen Client zu erstellen und mit den Daten aus der Karte zu füttern).
 
-### Alles zusammen
+### Alles zusammen 📚
 
 Unser Wunsch war, das die Plattform intuitiv zu benutzen ist, Spaß macht und respektvoll und sensibel auf die Ansprüche der Nutzer*innen – auch hinsichtlich des Datenschutzes – eingeht. Wir hoffen, dass wir diesem Anspruch in den letzten Monaten der Projektentwicklung nachkommen konnten. 
 
