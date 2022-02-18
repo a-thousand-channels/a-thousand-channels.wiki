@@ -12,7 +12,7 @@ summary: A 1000 channels ist ein Softwareprojekt. Seit September 2021 entwicklen
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_073ef510c5533d10faece4f869b8dffd.jpg?raw=true" width="300">
 
-## Ein digitales Angebot um queere Geschichten zu kartieren
+## Ein digitales Angebot um queere Geschichten zu kartieren 🌎📚🗺
 
 Seit September 2021 entwickeln wir eine Mappingplattform, mit der queere Narrationen leicht zugänglich auf einer Karte visualisiert und veröffentlicht werden können.
 
@@ -53,14 +53,14 @@ Die technische Entwicklung haben wir durch Tools wie Rspec, Capybara, Cypress, R
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/orte%20small%20samall%20small.gif)
 
-### Webclient
+### Webclient 💻
 
 Die fertige Karte kann über ein einfaches Frontend betrachtet und veröffentlicht werden. Wir haben dazu einen Webclient konzipiert und designt, der die Karte schnell, einfach und intuitiv benutzbar macht. Dabei hilft ein innovatives UI-Design. Über verschiedene Optionen – etwa Hintergrundbild und -farbe, Auswahl einer Hintergrundkarte – können die Produzent*innen der Karte das Aussehen des Clients bestimmen. <br>
 Das Ergebnis ist mobile-first, die Views lassen sich durch Swipes, Tastatur oder Mausklicks ansteuern.
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--client-mockup-navigation.jpg?raw=true" width="300">
 
-### Datenschutz
+### Datenschutz 🤭
 
 Wir haben mehrere kleine Datenschutz-Funktionen in das Backend implementiert, u.a. eine Rasterfunktion die die Verfremdung von Bilder erlaubt, eine Funktion die automatisch Metadaten aus Bildern entfernt sowie eine experimentelle Funktion zur Verschleierung von Geodaten (etwa um die Lokalisierung von sensiblen Orten zu erschweren).
 
@@ -68,7 +68,7 @@ Wir haben mehrere kleine Datenschutz-Funktionen in das Backend implementiert, u.
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--backend-privacy-features.jpg?raw=true" width="300">
 
-### Map to go
+### Map to go 👜
 
 Für die User*innen wollen wir eine strukturelle Abhängigkeit vermeiden, die bei der Benutzung einer Plattform im Internet (oder eines "Software-as-a-service") entsteht. Daher setzen wir am Ende eines Mappingprozess mit unserer Plattform das Angebot, die Karte "mitzunehmen". <br>
 Dieses Feature haben wir Map-to-go genannt: Die eigene Karte kann schwellenniedrig als statische Website exportiert und auf dem eigenen Webspace veröffentlicht werden. (Und für technisch Versierte steht eine einfache JSON-Schnittstelle zu Verfügung, um einen eigenen Client zu erstellen und mit den Daten aus der Karte zu füttern).
@@ -83,7 +83,7 @@ Anders gesagt: Ohne viel Vorkenntnisse kann eine Karte erstellt werden; mit mehr
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/animationmobild-1.jpg" width="500">
 
-## Background
+## Background 🏙
 
 Kurz zu den verwendeten Technologien und Programmen, die alle Freie und Open Source Software sind :)
 
@@ -96,17 +96,17 @@ Kurz zu den verwendeten Technologien und Programmen, die alle Freie und Open Sou
 > Unsere Karten basieren auf der Mercator-Projektion. Aus unserer Sicht stellt sie eine problematische und vermeidenswerte Form der Projektion dar. Mit ihr wird der globale Norden stark vergrößert dargestellt; diese Verzerrungen unterstützen eine euro-zentristische Sicht auf die Welt.<br>
 > Wir konnten in dem von uns verwendeten Technologie-Stack nicht auf eine alternative Projektion umstellen. Es gibt aber Anzeichen dafür, dass es hier bald technologische Verbesserungen geben wird (kommerzielle GIS-Anbieter haben in der letzten Zeit entsprechende praxis-taugliche Alternativen entwickelt). Wir werden die Entwicklung für freie Werkzeuge beobachten und falls es uns möglich ist, werden wir diese auch unterstützen und implementieren.
 
-## Wie weiter? (Ein Ausblick)
+## Wie weiter? (Ein Ausblick) 🚀
 
 Wir holen jetzt einmal tief Luft und basteln bestimmt noch an ein paar Ecken weiter. Gleichzeitig suchen wir weitere Initiativen, die Interesse haben, unsere Plattform für ihre queeren Mappings auszuprobieren. Auf diese Kooperationen freuen wir uns und sind sehr gespannt auf die Ergebnisse. <br>
 Wir werden versuchen, unser Projekt zu verstetigen, damit diese Plattform auch längerfristig erhalten und ausgebaut werden kann. <br>
 Daher würden wir uns sehr über praktische oder auch finanzielle Unterstützung freuen, die uns hilft das Projekt nachhaltig zu entwickeln.
 
-## Danke!
+## Danke! 🎊
 
 Besonderen Dank für Begleitung, Unterstützung und Feedback: Pau* Schwer, Uxía Iglesias, Abdulghaffar Tammaa, Nina Siessegger (für den Crashkurs gitbasierte Projektentwicklung), Ngọc Triệu von Simply Secure, Thomas T., Fuchs, Garabatos Atelier, die Arbeitsgruppe "Queer narratives, mapped", Marie Guthub und den Prototype Fund sowie unsere Ansprechpersonen vom DLR.
 
-## Links:
+## Links: 🔌
 
 Unser Website: https://www.a-thousand-channels.xyz/ <br>
 Democlient:  https://a-thousand-channels.github.io/a1000c-map-client/ <br> 
