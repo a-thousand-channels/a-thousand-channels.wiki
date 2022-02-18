@@ -75,7 +75,7 @@ Dieses Feature haben wir Map-to-go genannt: Die eigene Karte kann schwellenniedr
 
 Unser Wunsch war, das die Plattform intuitiv zu benutzen ist, Spaß macht und respektvoll und sensibel auf die Ansprüche der Nutzer*innen – auch hinsichtlich des Datenschutzes – eingeht. Wir hoffen, dass wir diesem Anspruch in den letzten Monaten der Projektentwicklung nachkommen konnten. 
 
-Den Weg vom ersten Eintrag auf einer neuen Karte bis zum fertigen Webclient haben wir möglichst einfach gehalten. >br>
+Den Weg vom ersten Eintrag auf einer neuen Karte bis zum fertigen Webclient haben wir möglichst einfach gehalten. <br>
 Die Plattform bietet aber auch Möglichkeiten, eine Karte zu erstellen und zu gestalten, die die jeweils besonderen Narrationen visuell aufgreift und umsetzt, etwa durch einen Fork unseres Webclients (eine Kopie zur eigenen Anpassung) oder die Nutzung der Daten-Schnittstelle (via JSON).<br>
 Anders gesagt: Ohne viel Vorkenntnisse kann eine Karte erstellt werden; mit mehr technischen Skills oder dem Interesse, sich diese anzueignen, ist es aber auch möglich – weiterhin schnell und einfach, wie wir hoffen –  tiefer in die individuelle Gestaltung der Karte einzutauchen.
 
