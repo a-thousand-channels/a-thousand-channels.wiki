@@ -96,7 +96,8 @@ Kurz zu den verwendeten Technologien und Programmen, die alle Freie und Open Sou
 * Ruby on Rails für das Backend, Tests mit RSpec + Capybara
 * Nuxt und TailwindCSS für den Client, Test mit Cypress
 
-
+> Unsere Karten basieren auf der Mercator-Projektion. Aus unserer Sicht stellt sie eine problematische und vermeidenswerte Form der Projektion dar. Mit ihr wird der globale Norden stark vergrößert dargestellt; diese Verzerrungen unterstützen eine euro-zentristische Sicht auf die Welt.<br>
+> Wir konnten in dem von uns verwendeten Technologie-Stack nicht auf eine alternative Projektion umstellen. Es gibt aber Anzeichen dafür, dass es hier bald technologische Verbesserungen geben wird (kommerzielle GIS-Anbieter haben in der letzten Zeit entsprechende praxis-taugliche Alternativen entwickelt). Wir werden die Entwicklung für freie Werkzeuge beobachten und falls es uns möglich ist, werden wir diese auch unterstützen und implementieren.
 
 ## Wie weiter? (Ein Ausblick)
 
@@ -104,9 +105,12 @@ Wir holen jetzt einmal tief Luft und basteln bestimmt noch an ein paar Ecken wei
 Wir werden versuchen, unser Projekt zu verstetigen, damit diese Plattform auch längerfristig erhalten und ausgebaut werden kann. <br>
 Daher würden wir uns sehr über praktische oder auch finanzielle Unterstützung freuen, die uns hilft das Projekt nachhaltig zu entwickeln.
 
-
-
-
-
-
 ## Danke!
+
+Besonderen Dank für Begleitung, Unterstützung und Feedback: Pau* Schwer, Uxía Iglesias, Abdulghaffar Tammaa, Nina Siessegger (für den Crashkurs gitbasierte Projektentwicklung), Ngọc Triệu von Simply Secure, Thomas T., Fuchs, Garabatos Atelier, die Arbeitsgruppe "Queer narratives, mapped", Marie Guthub und den Prototype Fund sowie unsere Ansprechpersonen vom DLR.
+
+## Links:
+
+Unser Website: https://www.a-thousand-channels.xyz/ <br>
+Democlient:  https://a-thousand-channels.github.io/a1000c-map-client/ <br> 
+Making of:    https://www.are.na/a-thousand-channels
