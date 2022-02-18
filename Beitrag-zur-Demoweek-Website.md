@@ -93,7 +93,7 @@ Kurz zu den verwendeten Technologien und Programmen, die alle Freie und Open Sou
 * Ruby on Rails für das Backend, Tests mit RSpec + Capybara
 * Nuxt und TailwindCSS für den Client, Test mit Cypress
 
-> Unsere Karten basieren auf der Mercator-Projektion. Aus unserer Sicht stellt sie eine problematische und vermeidenswerte Form der Projektion dar. Mit ihr wird der globale Norden stark vergrößert dargestellt; diese Verzerrungen unterstützen eine euro-zentristische Sicht auf die Welt.<br>
+> [Unsere Karten basieren auf der Mercator-Projektion](https://github.com/a-thousand-channels/ORTE-backend/wiki/Why-we-(still)-use-the-Mercator-projection-%F0%9F%97%BA%EF%B8%8F). Aus unserer Sicht stellt sie eine problematische und vermeidenswerte Form der Projektion dar. Mit ihr wird der globale Norden stark vergrößert dargestellt; diese Verzerrungen unterstützen eine euro-zentristische Sicht auf die Welt.<br>
 > Wir konnten in dem von uns verwendeten Technologie-Stack nicht auf eine alternative Projektion umstellen. Es gibt aber Anzeichen dafür, dass es hier bald technologische Verbesserungen geben wird (kommerzielle GIS-Anbieter haben in der letzten Zeit entsprechende praxis-taugliche Alternativen entwickelt). Wir werden die Entwicklung für freie Werkzeuge beobachten und falls es uns möglich ist, werden wir diese auch unterstützen und implementieren.
 
 ## Wie weiter? (Ein Ausblick) 🚀
