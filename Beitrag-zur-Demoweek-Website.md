@@ -102,6 +102,8 @@ Wir holen jetzt einmal tief Luft und basteln bestimmt noch an ein paar Ecken wei
 Wir werden versuchen, unser Projekt zu verstetigen, damit diese Plattform auch längerfristig erhalten und ausgebaut werden kann. <br>
 Daher würden wir uns sehr über praktische oder auch finanzielle Unterstützung freuen, die uns hilft das Projekt nachhaltig zu entwickeln.
 
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/AthousandchannelsHintergrund.jpg)
+
 ## Danke! 🎊
 
 Besonderen Dank für Begleitung, Unterstützung und Feedback: Pau* Schwer, Uxía Iglesias, Abdulghaffar Tammaa, Nina Siessegger (für den Crashkurs gitbasierte Projektentwicklung), Ngọc Triệu von Simply Secure, Thomas T., Fuchs, Garabatos Atelier, die Arbeitsgruppe "Queer narratives, mapped", Marie Guthub und den Prototype Fund sowie unsere Ansprechpersonen vom DLR.
