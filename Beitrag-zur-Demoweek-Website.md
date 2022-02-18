@@ -10,12 +10,7 @@ summary: A 1000 channels ist ein Softwareprojekt. Seit September 2021 entwicklen
 
 # A Thousand Channels – eine queere 🏳️‍🌈 Mapping 🌎 Plattform 🎁
 
-## Idee
-
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_073ef510c5533d10faece4f869b8dffd.jpg?raw=true" width="300">
-
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--client-mockup-navigation.jpg?raw=true" width="300">
-
 
 ## Ein digitales Angebot um queere Geschichten zu kartieren
 
@@ -39,8 +34,6 @@ Unseren Design- und Entwicklungsprozess haben wir in einem Arena-Channel dokumen
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-demo-relations.jpg?raw=true" width="750">
 
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/animationmobild-1.jpg)
-
 (Scribbles)
 
 ## Ein Baukasten 🪜🔧
@@ -56,14 +49,14 @@ In einem begleitenden Wiki werden grundlegende Schritte der Benutzung erklärt.
 
 Die technische Entwicklung haben wir durch Tools wie Rspec, Capybara, Cypress, Rubocop begleitet und stabilisiert.
 
-
-
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-maptogo-scribble.jpg" width="250">
 
 ### Webclient
 
-Die fertige Karte kann über ein einfaches Frontend betrachtet und veröffentlicht werden. Wir haben dazu einen Webclient konzipiert und designt, der die Karte schnell, einfach und inituitiv benutzbar macht. Dabei hilft ein innovatives UI-Design. Über verschiedene Optionen – etwa Hintergrundbild und -farbe, Auswahl einer Hintergrundkarte – können die Produzent*innen der Karte das Aussehen des Clients bestimmen. <br>
+Die fertige Karte kann über ein einfaches Frontend betrachtet und veröffentlicht werden. Wir haben dazu einen Webclient konzipiert und designt, der die Karte schnell, einfach und intuitiv benutzbar macht. Dabei hilft ein innovatives UI-Design. Über verschiedene Optionen – etwa Hintergrundbild und -farbe, Auswahl einer Hintergrundkarte – können die Produzent*innen der Karte das Aussehen des Clients bestimmen. <br>
 Das Ergebnis ist mobile-first, die Views lassen sich durch Swipes, Tastatur oder Mausklicks ansteuern.
+
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--client-mockup-navigation.jpg?raw=true" width="300">
 
 ### Datenschutz
 
@@ -85,6 +78,8 @@ Unser Wunsch war, das die Plattform intuitiv zu benutzen ist, Spaß macht und re
 Den Weg vom ersten Eintrag auf einer neuen Karte bis zum fertigen Webclient haben wir möglichst einfach gehalten. >br>
 Die Plattform bietet aber auch Möglichkeiten, eine Karte zu erstellen und zu gestalten, die die jeweils besonderen Narrationen visuell aufgreift und umsetzt, etwa durch einen Fork unseres Webclients (eine Kopie zur eigenen Anpassung) oder die Nutzung der Daten-Schnittstelle (via JSON).<br>
 Anders gesagt: Ohne viel Vorkenntnisse kann eine Karte erstellt werden; mit mehr technischen Skills oder dem Interesse, sich diese anzueignen, ist es aber auch möglich – weiterhin schnell und einfach, wie wir hoffen –  tiefer in die individuelle Gestaltung der Karte einzutauchen.
+
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/animationmobild-1.jpg" width="500">
 
 ## Background
 
