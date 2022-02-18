@@ -23,7 +23,7 @@ summary: A 1000 channels ist ein Softwareprojekt. Seit September 2021 entwicklen
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_d8dd8ac88e1ab2f8feaca6c0410f7430.gif?raw=true" width="250">
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-demo-relations.jpg?raw=true" width="550">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-demo-relations.jpg?raw=true" width="750">
 
 (Scribbles)
 
