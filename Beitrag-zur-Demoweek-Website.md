@@ -51,6 +51,8 @@ Die technische Entwicklung haben wir durch Tools wie Rspec, Capybara, Cypress, R
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-maptogo-scribble.jpg" width="250">
 
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/orte%20small%20samall%20small.gif)
+
 ### Webclient
 
 Die fertige Karte kann über ein einfaches Frontend betrachtet und veröffentlicht werden. Wir haben dazu einen Webclient konzipiert und designt, der die Karte schnell, einfach und intuitiv benutzbar macht. Dabei hilft ein innovatives UI-Design. Über verschiedene Optionen – etwa Hintergrundbild und -farbe, Auswahl einer Hintergrundkarte – können die Produzent*innen der Karte das Aussehen des Clients bestimmen. <br>
