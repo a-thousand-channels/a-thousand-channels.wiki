@@ -10,7 +10,7 @@ summary: A 1000 channels ist ein Softwareprojekt. Seit September 2021 entwicklen
 
 # A Thousand Channels – eine queere 🏳️‍🌈 Mapping 🌎 Plattform 🎁
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_073ef510c5533d10faece4f869b8dffd.jpg?raw=true" width="300">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_073ef510c5533d10faece4f869b8dffd.jpg?raw=true" width="300" alt="Screenshot eines Whiteboards zur Ideenfindung des Projekts">
 
 ## Ein digitales Angebot um queere Geschichten zu kartieren 🧶
 
@@ -28,11 +28,9 @@ Wir sind superhappy, dass wir im Entwicklungsprozess verschiedene Mappings integ
 
 Unseren [Design- und Entwicklungsprozess](https://www.are.na/a-thousand-channels haben wir in einem Arena-Channel) dokumentiert.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-client-scribble.jpg?raw=true" width="250">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-client-scribble.jpg?raw=true" width="250" alt="Scribble für ds Userinterface des Webclients">
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_d8dd8ac88e1ab2f8feaca6c0410f7430.gif?raw=true" width="250">
-
-(Scribbles)
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/original_d8dd8ac88e1ab2f8feaca6c0410f7430.gif?raw=true" width="250" alt="Animation eines Prototypen für die Visualisierung von Beziehung zwischen Orten">
 
 ## Ein Baukasten 🔧
 
@@ -47,24 +45,24 @@ In einem begleitenden Wiki werden grundlegende Schritte der Benutzung erklärt.
 
 Die technische Entwicklung haben wir durch Tools wie Rspec, Capybara, Cypress, Rubocop begleitet und stabilisiert.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-maptogo-scribble.jpg" width="250">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c-maptogo-scribble.jpg" width="250" alt="Scribble für die Userinterface-Erweiterung des ORTE Backends">
 
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/orte%20small%20samall%20small.gif)
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/orte%20small%20samall%20small.gif width="450" alt="Screencast des ORTE Backends mit den wichtigesten Aktionen">
 
 ### Webclient 📱
 
 Die fertige Karte kann über ein einfaches Frontend betrachtet und veröffentlicht werden. Wir haben dazu einen Webclient konzipiert und designt, der die Karte schnell, einfach und intuitiv benutzbar macht. Dabei hilft ein innovatives UI-Design. Über verschiedene Optionen – etwa Hintergrundbild und -farbe, Auswahl einer Hintergrundkarte – können die Produzent*innen der Karte das Aussehen des Clients bestimmen. <br>
 Das Ergebnis ist mobile-first, die Views lassen sich durch Swipes, Tastatur oder Mausklicks ansteuern.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--client-mockup-navigation.jpg?raw=true" width="300">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--client-mockup-navigation.jpg?raw=true" width="300" alt="Mockup für die Navigation des Webclients">
 
 ### Datenschutz 🤭
 
 Wir haben mehrere kleine Datenschutz-Funktionen in das Backend implementiert, u.a. eine Rasterfunktion die die Verfremdung von Bilder erlaubt, eine Funktion die automatisch Metadaten aus Bildern entfernt sowie eine experimentelle Funktion zur Verschleierung von Geodaten (etwa um die Lokalisierung von sensiblen Orten zu erschweren).
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--backend-rasterizing2.gif?raw=true" width="300">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--backend-rasterizing2.gif?raw=true" width="300" alt="Beispiel für die Rasterung eines Fotos, hier jeweils ein Foto und davor die gerasterte Version">
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--backend-privacy-features.jpg?raw=true" width="300">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/a1000c--backend-privacy-features.jpg?raw=true" width="300" alt="Screenshot mit der Option die Privacy-Features zu aktivieren">
 
 ### Map to go 👜
 
@@ -79,7 +77,7 @@ Den Weg vom ersten Eintrag auf einer neuen Karte bis zum fertigen Webclient habe
 Die Plattform bietet aber auch Möglichkeiten, eine Karte zu erstellen und zu gestalten, die die jeweils besonderen Narrationen visuell aufgreift und umsetzt, etwa durch einen Fork unseres Webclients (eine Kopie zur eigenen Anpassung) oder die Nutzung der Daten-Schnittstelle (via JSON).<br>
 Anders gesagt: Ohne viel Vorkenntnisse kann eine Karte erstellt werden; mit mehr technischen Skills oder dem Interesse, sich diese anzueignen, ist es aber auch möglich – weiterhin schnell und einfach, wie wir hoffen –  tiefer in die individuelle Gestaltung der Karte einzutauchen.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/animationmobild-1.jpg" width="500">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/main/demoweek/animationmobild-1.jpg" width="500" alt="Ein Smartphone auf einem Stativ, dahinter die Bühne auf der ein Stopptrick-Video entsteht">
 
 ## Background 🏙
 
